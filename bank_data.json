@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Ndukiye",
+        "balance": "1000",
+        "account_type": "savings"
+    },
+    {
+        "name": "Nengi",
+        "balance": 5000,
+        "account_type": "current"
+    }
+]
